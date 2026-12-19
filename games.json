@@ -1051,5 +1051,25 @@
    "https://media.rawg.io/media/screenshots/857/8573b9f4f06a0c112d6e39cdf3544881.jpg",
    "https://media.rawg.io/media/screenshots/985/985e3e1f1d1af1ab0797d43a95d472cc.jpg"
   ]
+ },
+ {
+  "id": "chrono-trigger",
+  "title": "Chrono Trigger",
+  "platform": "SNES",
+  "genre": "RPG",
+  "finished": "",
+  "status": "In progress",
+  "notes": "",
+  "cover": "https://media.rawg.io/media/games/ae4/ae404f4e0f504131199703c09111bb78.jpg",
+  "trailer": "",
+  "trailerPreview": "",
+  "screenshots": [
+   "https://media.rawg.io/media/screenshots/162/16230fceae21851f8e89da6d6241541d.jpg",
+   "https://media.rawg.io/media/screenshots/e3e/e3e62cea4c544d6be2dc9664716cd1c9.jpg",
+   "https://media.rawg.io/media/screenshots/101/101bc8e2152f8377ba4e7cca8277219d.jpg",
+   "https://media.rawg.io/media/screenshots/e28/e283b0528945068e0ae0fb6e2cccfab5.jpg",
+   "https://media.rawg.io/media/screenshots/492/492df7f8f68f0a3f2d414f857c30c07d.jpg",
+   "https://media.rawg.io/media/screenshots/7f6/7f6ef0603fe22002db4798e504f7c858.jpg"
+  ]
  }
 ]
